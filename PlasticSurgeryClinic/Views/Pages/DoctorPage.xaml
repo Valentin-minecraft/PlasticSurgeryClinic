@@ -1,0 +1,121 @@
+﻿<Page x:Class="PlasticSurgeryClinic.Views.Pages.DoctorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Панель врача" 
+      Height="600" 
+      Width="900">
+
+    <Grid Background="#F0F8FF">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+
+         
+            <TextBlock Text="👨‍⚕️ ПАНЕЛЬ ВРАЧА" 
+                      FontSize="24" 
+                      FontWeight="Bold"
+                      Foreground="#2C3E50"
+                      HorizontalAlignment="Center"
+                      Margin="0,0,0,30"/>
+
+         
+            <Border Background="White" 
+                    CornerRadius="10" 
+                    Padding="30"
+                    BorderBrush="#2ECC71" 
+                    BorderThickness="2"
+                    Height="500"
+                    Width="800">
+
+                <StackPanel>
+
+                  
+                    <TextBlock Text="Добро пожаловать, доктор Смирнов А.П.!" 
+                              FontSize="18"
+                              FontWeight="Bold"
+                              HorizontalAlignment="Center"
+                              Margin="0,0,0,20"
+                              Foreground="#2C3E50"/>
+
+                    <TextBlock Text="Специализация: Пластический хирург" 
+                              FontSize="14"
+                              TextWrapping="Wrap"
+                              TextAlignment="Center"
+                              Margin="0,0,0,30"
+                              Foreground="#27AE60"
+                              FontWeight="Bold"/>
+
+               
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                   
+                        <WrapPanel Grid.Row="0" HorizontalAlignment="Center" Margin="0,0,0,15">
+                            <Button x:Name="btnMyAppointments" 
+                                    Content="📅 Мои записи" 
+                                    Width="180" 
+                                    Height="40"
+                                    Margin="5"
+                                    Background="#3498DB"
+                                    Foreground="White"
+                                    FontWeight="Bold"
+                                    Click="btnMyAppointments_Click"/>
+
+                            <Button x:Name="btnTodaySchedule" 
+                                    Content="📋 На сегодня" 
+                                    Width="180" 
+                                    Height="40"
+                                    Margin="5"
+                                    Background="#2ECC71"
+                                    Foreground="White"
+                                    FontWeight="Bold"
+                                    Click="btnTodaySchedule_Click"/>
+                        </WrapPanel>
+
+                     
+                        <WrapPanel Grid.Row="1" HorizontalAlignment="Center">
+                            <Button Content="👥 Мои пациенты" 
+                                    Width="180" 
+                                    Height="40"
+                                    Margin="5"
+                                    Background="#9B59B6"
+                                    Foreground="White"
+                                    FontWeight="Bold"
+                                    Click="btnMyPatients_Click"/>
+
+                            <Button Content="📊 Статистика" 
+                                    Width="180" 
+                                    Height="40"
+                                    Margin="5"
+                                    Background="#95A5A6"
+                                    Foreground="White"
+                                    FontWeight="Bold"
+                                    Click="btnStatistics_Click"/>
+                        </WrapPanel>
+                    </Grid>
+
+                
+                    <Border Background="#F8F9FA" 
+                            CornerRadius="8" 
+                            Padding="15"
+                            BorderBrush="#D5DBDB" 
+                            BorderThickness="1"
+                            Margin="0,30,0,0"
+                            Height="200">
+
+                        <ScrollViewer VerticalScrollBarVisibility="Auto">
+                            <TextBlock x:Name="txtAppointmentsInfo" 
+                                      Text="Нажмите 'Мои записи' для просмотра"
+                                      TextWrapping="Wrap"
+                                      FontSize="12"
+                                      LineHeight="18"/>
+                        </ScrollViewer>
+                    </Border>
+
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </Grid>
+</Page>

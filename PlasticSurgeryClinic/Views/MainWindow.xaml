@@ -1,0 +1,43 @@
+﻿<Window x:Class="PlasticSurgeryClinic.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Клиника пластической хирургии" 
+        Height="1080" 
+        Width="1080"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+
+        <Border Background="#3498DB" Grid.Row="0" Padding="10">
+            <DockPanel>
+                <TextBlock Text="Клиника пластической хирургии" 
+                          FontSize="20" 
+                          FontWeight="Bold" 
+                          Foreground="White"
+                          VerticalAlignment="Center"/>
+
+                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                    <TextBlock x:Name="txtUserInfo" 
+                              Text="Гость" 
+                              Foreground="White"
+                              VerticalAlignment="Center"
+                              Margin="30,5,20,0"
+                              FontWeight="Bold"/>
+
+                    
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+      
+        <Frame x:Name="MainFrame" 
+               Grid.Row="1" 
+               NavigationUIVisibility="Hidden"/>
+
+    </Grid>
+</Window>
